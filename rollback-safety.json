@@ -112,6 +112,15 @@
       "migrations": [
         "0042_usage_channel"
       ]
+    },
+    "0.9.28": {
+      "classification": "not-rollback-safe",
+      "from": "0ebf91c5e2565da4534b6f472095c581cca4f381",
+      "to": "7e069464f11f352ef9421bee981449f37c20eba5",
+      "migrations": [
+        "0043_excepted_hits",
+        "0044_allow_rules"
+      ]
     }
   }
 }
