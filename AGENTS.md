@@ -167,7 +167,8 @@ manifest cannot add a line of its own to the message. Rulesets let only the rele
   passes, 1 when a check refuses it, and 2 when no verdict could be reached or the arguments are
   wrong (a version that is not an exact `x.y.z` is a usage error, not a refusal).
 
-`preflight` and `aka-claude-tools` still float on their default branches (not fleet-deployed).
+`aka-claude-tools` (both entries) is pinned to a release tag in `source.ref`: a merge to its `main` reaches nobody, and each release
+moves the ref here in a pull request after the tag exists. `preflight` still floats on its default branch (not fleet-deployed).
 
 ## Workflow
 

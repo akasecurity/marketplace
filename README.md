@@ -100,7 +100,7 @@ moved the ai-tc pin, its `fleet-v<N>` tag also records it: `approver: none` and 
 `approver: unknown` and who merged it, when an approval cannot be confirmed or told from the final head's
 pusher's own; or a note that `validate` had not passed on the final head.
 
-`preflight` and `aka-claude-tools` still float on their default branches.
+`aka-claude-tools` is served from a release tag, which each of its releases moves. `preflight` still floats on its default branch.
 
 </details>
 
