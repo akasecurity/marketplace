@@ -35,7 +35,7 @@
         "path": "plugins/claude-tools",
         "ref": "v0.7.1"
       },
-      "description": "Renamed to aka-claude-tools. This entry stays one release (0.5.2) so existing installs keep working; uninstall claude-tools@akasecurity, then install aka-claude-tools@akasecurity."
+      "description": "Old name of aka-claude-tools, kept so that existing installs keep working. To switch, uninstall claude-tools@akasecurity, then install aka-claude-tools@akasecurity."
     },
     {
       "name": "ai-tc",
