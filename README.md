@@ -26,8 +26,21 @@ From [akasecurity](https://akasecurity.io). Documentation: [akasecurity.github.i
 | Tool | What it does | Install handle | Status |
 |---|---|---|---|
 | **preflight** | An independent multi-model review crew for coding agents — two blind cross-family reads plus an independent judge that filters false positives, report-only. Plus `secure-research`: cited web research spread across several search engines. | `preflight@akasecurity` | ✅ available |
-| **aka-claude-tools** | The security defaults Claude Code doesn't ship with — guard hooks (command-guard, leak-guard, mcp-guard, post-guard) that block pipe-to-shell and catch secrets before they leave. | `aka-claude-tools@akasecurity` (was `claude-tools@akasecurity`, renamed in 0.5.2) | ✅ available |
+| **aka-claude-tools** | Guards for Claude Code, plus a hardened baseline: clean context, locked credentials, guarded egress. From here you install the guard hooks (command-guard, leak-guard, mcp-guard, post-guard); the whole kit installs from [its repository](https://github.com/akasecurity/aka-claude-tools). | `aka-claude-tools@akasecurity` (was `claude-tools@akasecurity`, renamed in 0.5.2) | ✅ available |
 | **ai-tc** — AI Traffic Control | An open-source control plane for coding agents — intercepts prompts, tool calls, and responses, scans them against rule packs for secrets and sensitive data, then monitors, warns, redacts, or blocks before anything reaches the model. Runs entirely locally. | `ai-tc@akasecurity` | ✅ available |
+
+## The AKA tool kits
+
+Guards for five coding agents. Each kit stops risky commands and removes known keys and tokens from tool output.
+`aka-claude-tools` installs from this marketplace, the others from their own repositories.
+
+| Kit | For | Install |
+|---|---|---|
+| [aka-claude-tools](https://github.com/akasecurity/aka-claude-tools) | Claude Code | `/plugin install aka-claude-tools@akasecurity` |
+| [aka-codex-tools](https://github.com/akasecurity/aka-codex-tools#install) | Codex | [two commands, then trust its hooks](https://github.com/akasecurity/aka-codex-tools#install) |
+| [aka-agy-tools](https://github.com/akasecurity/aka-agy-tools#install) | Antigravity | `agy plugin install https://github.com/akasecurity/aka-agy-tools` |
+| [aka-pi-tools](https://github.com/akasecurity/aka-pi-tools#install) | Pi | `pi install git:github.com/akasecurity/aka-pi-tools` |
+| [aka-opencode-tools](https://github.com/akasecurity/aka-opencode-tools#install) | OpenCode | clone it and name its folder in `opencode.json` |
 
 ## Install
 
@@ -59,7 +72,7 @@ agy plugin install https://github.com/akasecurity/preflight-skills
 documents the exact command for each — e.g. OpenCode adds
 `"preflight-skills@git+https://github.com/akasecurity/preflight-skills.git"` to `opencode.json`.
 See [preflight-skills](https://github.com/akasecurity/preflight-skills) and
-[claude-tools](https://github.com/akasecurity/claude-tools).
+the [AKA tool kits](#the-aka-tool-kits).
 
 **Standalone CLI** (no coding agent): `brew install akasecurity/tap/aka-claude-tools` or
 `brew install akasecurity/tap/preflight` — see
@@ -69,7 +82,8 @@ CLI-first alternative to the marketplace plugin above (which stays the default):
 then run `aka init` — it detects whether the Claude Code plugin is installed and offers to add it.
 
 > Codex and Antigravity currently install **preflight** (multi-harness). `aka-claude-tools` and `ai-tc`
-> are Claude Code tools; on other harnesses install `aka-claude-tools` via its shell kit / Homebrew.
+> are Claude Code tools; Codex, Antigravity, Pi and OpenCode each have
+> [their own tool kit](#the-aka-tool-kits).
 
 ## Version pinning
 
