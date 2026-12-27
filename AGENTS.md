@@ -7,8 +7,9 @@ global layer — never repeats them.
 
 The **public** first-party plugin marketplace for AKA Security. It is a thin index: it holds no
 plugin code, only manifests that reference each tool's own repository, so a tool's releases flow
-through without a change here — with one deliberate exception, `ai-tc`, whose npm source is
-pinned to an exact version (see "ai-tc is pinned" below).
+through without a change here — with two deliberate exceptions: `ai-tc`, whose npm source is
+pinned to an exact version (see "ai-tc is pinned" below), and `aka-claude-tools`, whose source
+is pinned to a release tag.
 
 Public. Everything committed is visible immediately.
 
@@ -27,7 +28,7 @@ copy from (the org profile at `akasecurity/.github`, the Homebrew tap README, `a
 error here propagates outward.
 
 The two aggregators deliberately differ: Claude Code serves all four entries (the three plugins,
-and `claude-tools`, the old name of `aka-claude-tools`, which stays listed for one release), Codex
+and `claude-tools`, the old name of `aka-claude-tools`, which stays listed so existing installs keep working), Codex
 currently serves only `preflight`. That asymmetry is real, not drift — the README's closing note
 states it. Don't "fix" it by copying entries across.
 
@@ -167,7 +168,7 @@ manifest cannot add a line of its own to the message. Rulesets let only the rele
   passes, 1 when a check refuses it, and 2 when no verdict could be reached or the arguments are
   wrong (a version that is not an exact `x.y.z` is a usage error, not a refusal).
 
-`aka-claude-tools` (both entries) is pinned to a release tag in `source.ref`: a merge to its `main` reaches nobody, and each release
+`aka-claude-tools` (both entries) is pinned to a release tag in `source.ref`: a merge to its `main` reaches nobody through this marketplace, and each release
 moves the ref here in a pull request after the tag exists. `preflight` still floats on its default branch (not fleet-deployed).
 
 ## Workflow

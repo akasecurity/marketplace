@@ -16,8 +16,8 @@
 Add the marketplace once and
 install any tool your harness supports. First-party today; the manifests reference each tool's own
 repository (nothing is vendored here), so a tool's own releases flow through automatically —
-except **ai-tc**, whose npm source is pinned to an exact version and moves only when an
-approved pull request here moves it (see [Version pinning](#version-pinning)).
+except **ai-tc**, pinned to an exact npm version, and **aka-claude-tools**, pinned to a release tag.
+Each of those moves only when an approved pull request here moves it (see [Version pinning](#version-pinning)).
 
 From [akasecurity](https://akasecurity.io). Documentation: [akasecurity.github.io/marketplace-docs](https://akasecurity.github.io/marketplace-docs/). Each listed tool is licensed in its own repository.
 
