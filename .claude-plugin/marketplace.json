@@ -24,7 +24,7 @@
         "url": "https://github.com/akasecurity/aka-claude-tools.git",
         "path": "plugins/claude-tools"
       },
-      "description": "The security defaults Claude Code doesn't ship with: guard hooks (command-guard, leak-guard, mcp-guard, post-guard) that block pipe-to-shell and catch secrets before they leave. The full kit installs via shell/npm/Homebrew; this is the guard-hooks plugin."
+      "description": "Guards for Claude Code, plus a hardened baseline: clean context, locked credentials, guarded egress. The guard hooks (command-guard, leak-guard, mcp-guard, post-guard) block pipe-to-shell and catch secrets before they leave. The full kit installs via shell/npm/Homebrew; this is the guard-hooks plugin."
     },
     {
       "name": "claude-tools",
